@@ -1,0 +1,12 @@
+all:
+  children:
+    backend:
+      hosts:
+        backend-node:
+          ansible_host: 10.135.94.124
+          ansible_user: ubuntu
+    frontend:
+      hosts:
+        frontend-node:
+          ansible_host: 10.135.94.199
+          ansible_user: ubuntu
